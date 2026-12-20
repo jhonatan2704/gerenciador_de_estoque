@@ -16,6 +16,7 @@ public class Produto {
     @Size(min = 1, max = 100)
     private String produto;
     private int quantidade;
+    private Status estoqueAtivo;
 
     public UUID getId() {
         return id;
@@ -39,5 +40,13 @@ public class Produto {
 
     public void setQuantidade(int quantidade) {
         this.quantidade = quantidade;
+    }
+
+    public Status getEstoqueAtivo() {
+        return estoqueAtivo;
+    }
+
+    public void setEstoqueAtivo(Status estoqueAtivo) {
+        this.estoqueAtivo = estoqueAtivo;
     }
 }
